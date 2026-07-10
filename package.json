@@ -1,0 +1,14 @@
+{
+  "name": "sociologopoly-summer-2026",
+  "version": "1.0.0",
+  "description": "A sociology simulation of life chances, inequality, and social mobility.",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  },
+  "license": "CC-BY-NC-4.0"
+}
